@@ -15,7 +15,10 @@ Em 10 anos: cerca de 1 em 56 bilhões
 Em 100 anos: cerca de 1 em 5,6 bilhões
 
 COMO INSTALAR O PROGAMA NO SEU ESP32 LILYGO
+VIDEO ENSINANDO 
+https://youtu.be/JCzVKw3GLI4
 
+OU SIGA O PASSO A PASSO ABAIXO
 1. Instalar o Arduino IDE
 
 em arduino.cc/en/software
