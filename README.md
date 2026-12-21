@@ -84,3 +84,8 @@ Tools > Port: escolha a porta serial que apareceu quando você plugou a placa (e
 Compilar e gravar
 Clique no botão de seta (→) no canto superior esquerdo, ou Sketch > Upload.
 Aguarde compilar (pode demorar 1–2 minutos na primeira vez) e gravar.
+
+ME APOIE COM UM CAFÉ!
+
+<img width="782" height="782" alt="Screenshot_2026-12-21-09-06-12-497_com livingroomofsatoshi wallet" src="https://github.com/user-attachments/assets/e1cc756a-50bd-4a08-b101-f0d2450aa98e" />
+
