@@ -87,5 +87,8 @@ Aguarde compilar (pode demorar 1–2 minutos na primeira vez) e gravar.
 
 ME APOIE COM UM CAFÉ!
 
+BTC:bc1pcdv9elrj3h4r37tkjywtndlt7n80erjxw2mmxtmsqtdq8fnj9reqf20d8r
+USDB:spark1pgss880ks7ndwn6n7dyr5gr3tn4u9efc6nr2ajuswc2e70y0kw6cdffey4242r
+LIGHTNING>
 <img width="782" height="782" alt="Screenshot_2026-12-21-09-06-12-497_com livingroomofsatoshi wallet" src="https://github.com/user-attachments/assets/e1cc756a-50bd-4a08-b101-f0d2450aa98e" />
 
